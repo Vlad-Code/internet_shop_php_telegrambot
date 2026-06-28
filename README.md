@@ -14,7 +14,5 @@ Simple online store built with pure PHP, MySQL, and Telegram Bot API.
 - Telegram Bot API
 - HTML / CSS 
 
-## Installation
-1. Clone the repo:
-   ```bash
-   git clone https://github.com/[your_username]/internet-magazin-php.git
+
+  
